@@ -1,0 +1,248 @@
+
+ 2025 train starts 50285 test starts 25259 test races 2432 
+
+ form 
+Minimum expected refund multiple 1 
+                    bets                     wins                 miss_pct 
+               2423.0000                  83.0000                  96.5745 
+             median_odds               mean_p_pct                stake_won 
+                 36.8000                  11.1685             2423000.0000 
+            gross_refund               refund_won                  net_won 
+            1620200.0000             1595890.0000             -827110.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -34.1358                 -49.1020                 -16.9240 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                196.4842                   1.0000               87190.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -37.4290                 -33.1325 
+Minimum expected refund multiple 1.1 
+                    bets                     wins                 miss_pct 
+               2401.0000                  79.0000                  96.7097 
+             median_odds               mean_p_pct                stake_won 
+                 37.2000                  11.0816             2401000.0000 
+            gross_refund               refund_won                  net_won 
+            1600300.0000             1575990.0000             -825010.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -34.3611                 -49.2136                 -17.4258 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                198.2359                   1.0000               87190.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -37.6430                 -33.3486 
+Minimum expected refund multiple 1.25 
+                    bets                     wins                 miss_pct 
+               2341.0000                  69.0000                  97.0525 
+             median_odds               mean_p_pct                stake_won 
+                 37.9000                  10.8477             2341000.0000 
+            gross_refund               refund_won                  net_won 
+            1527900.0000             1503590.0000             -837410.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -35.7715                 -50.5574                 -18.5631 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                202.8452                   1.0000               87190.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -38.9829                 -34.7330 
+Minimum expected refund multiple 1.5 
+                    bets                     wins                 miss_pct 
+               2160.0000                  57.0000                  97.3611 
+             median_odds               mean_p_pct                stake_won 
+                 39.9000                  10.4809             2160000.0000 
+            gross_refund               refund_won                  net_won 
+            1401000.0000             1376690.0000             -783310.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -36.2644                 -53.6153                 -16.4306 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                216.6213                   1.0000               87190.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -39.4511                 -35.1389 
+
+ closing_combined 
+Minimum expected refund multiple 1 
+                    bets                     wins                 miss_pct 
+                790.0000                  76.0000                  90.3797 
+             median_odds               mean_p_pct                stake_won 
+                 15.6500                  11.0109              790000.0000 
+            gross_refund               refund_won                  net_won 
+             703500.0000              703500.0000              -86500.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -10.9494                 -42.9110                  21.6928 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                  8.9482                   0.0000               55400.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -15.4019                 -10.9494 
+Minimum expected refund multiple 1.1 
+                    bets                     wins                 miss_pct 
+                249.0000                  29.0000                  88.3534 
+             median_odds               mean_p_pct                stake_won 
+                 19.0000                  10.2077              249000.0000 
+            gross_refund               refund_won                  net_won 
+             359300.0000              359300.0000              110300.0000 
+                 roi_pct                  roi_low                 roi_high 
+                 44.2972                 -35.2217                 131.9972 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                 18.9172                   0.0000               55400.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                 37.0823                  44.2972 
+Minimum expected refund multiple 1.25 
+                    bets                     wins                 miss_pct 
+                 46.0000                   4.0000                  91.3043 
+             median_odds               mean_p_pct                stake_won 
+                 25.6500                   7.6051               46000.0000 
+            gross_refund               refund_won                  net_won 
+             108900.0000              108900.0000               62900.0000 
+                 roi_pct                  roi_low                 roi_high 
+                136.7391                 -63.6111                 385.3999 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                 34.6428                   0.0000               55400.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                124.9022                 136.7391 
+Minimum expected refund multiple 1.5 
+                    bets                     wins                 miss_pct 
+                  4.0000                   0.0000                 100.0000 
+             median_odds               mean_p_pct                stake_won 
+                 48.1500                   4.6157                4000.0000 
+            gross_refund               refund_won                  net_won 
+                  0.0000                   0.0000               -4000.0000 
+                 roi_pct                  roi_low                 roi_high 
+               -100.0000                -100.0000                -100.0000 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                 65.6405                   0.0000                   0.0000 
+roi_at_5pct_lower_refund                roi_gross 
+               -100.0000                -100.0000 
+
+Market favourite
+                    bets                     wins                 miss_pct 
+               2432.0000                 924.0000                  62.0066 
+             median_odds               mean_p_pct                stake_won 
+                  2.3000                  36.6660             2432000.0000 
+            gross_refund               refund_won                  net_won 
+            2014300.0000             2014300.0000             -417700.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -17.1752                 -21.7512                 -12.6103 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                -19.9905                   0.0000                5100.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -21.3164                 -17.1752 
+
+ 2026 train starts 75544 test starts 22084 test races 2152 
+
+ form 
+Minimum expected refund multiple 1 
+                    bets                     wins                 miss_pct 
+               2146.0000                  74.0000                  96.5517 
+             median_odds               mean_p_pct                stake_won 
+                 34.3000                  11.7150             2146000.0000 
+            gross_refund               refund_won                  net_won 
+            1400300.0000             1376848.0000             -769152.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -35.8412                 -55.5697                 -13.7481 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                189.5812                   1.0000               84148.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -39.0491                 -34.7484 
+Minimum expected refund multiple 1.1 
+                    bets                     wins                 miss_pct 
+               2131.0000                  72.0000                  96.6213 
+             median_odds               mean_p_pct                stake_won 
+                 34.8000                  11.5882             2131000.0000 
+            gross_refund               refund_won                  net_won 
+            1395800.0000             1372348.0000             -758652.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -35.6008                 -55.5408                 -13.2768 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                190.8734                   1.0000               84148.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -38.8207                 -34.5002 
+Minimum expected refund multiple 1.25 
+                    bets                     wins                 miss_pct 
+               2065.0000                  63.0000                  96.9492 
+             median_odds               mean_p_pct                stake_won 
+                 35.7000                  11.2595             2065000.0000 
+            gross_refund               refund_won                  net_won 
+            1366400.0000             1342948.0000             -722052.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -34.9662                 -55.3158                 -12.2052 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                196.3970                   1.0000               84148.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -38.2179                 -33.8305 
+Minimum expected refund multiple 1.5 
+                    bets                     wins                 miss_pct 
+               1891.0000                  45.0000                  97.6203 
+             median_odds               mean_p_pct                stake_won 
+                 37.8000                  10.6945             1891000.0000 
+            gross_refund               refund_won                  net_won 
+            1201500.0000             1178048.0000             -712952.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -37.7024                 -60.6278                 -11.3136 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                210.9157                   1.0000               84148.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -40.8173                 -36.4622 
+
+ closing_combined 
+Minimum expected refund multiple 1 
+                    bets                     wins                 miss_pct 
+                514.0000                  67.0000                  86.9650 
+             median_odds               mean_p_pct                stake_won 
+                 11.9000                  12.4025              514000.0000 
+            gross_refund               refund_won                  net_won 
+             527100.0000              527100.0000               13100.0000 
+                 roi_pct                  roi_low                 roi_high 
+                  2.5486                 -23.9342                  31.0943 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                  8.1668                   0.0000               46400.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                 -2.5788                   2.5486 
+Minimum expected refund multiple 1.1 
+                    bets                     wins                 miss_pct 
+                150.0000                  14.0000                  90.6667 
+             median_odds               mean_p_pct                stake_won 
+                 15.0000                  12.0736              150000.0000 
+            gross_refund               refund_won                  net_won 
+             107700.0000              107700.0000              -42300.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -28.2000                 -69.6971                  18.3445 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                 19.0547                   0.0000               29300.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -31.7900                 -28.2000 
+Minimum expected refund multiple 1.25 
+                    bets                     wins                 miss_pct 
+                 23.0000                   2.0000                  91.3043 
+             median_odds               mean_p_pct                stake_won 
+                 19.0000                  12.2947               23000.0000 
+            gross_refund               refund_won                  net_won 
+              11000.0000               11000.0000              -12000.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -52.1739                -100.0000                  10.0000 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                 38.0221                   0.0000                6300.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -54.5652                 -52.1739 
+Minimum expected refund multiple 1.5 
+                    bets                     wins                 miss_pct 
+                  4.0000                   0.0000                 100.0000 
+             median_odds               mean_p_pct                stake_won 
+                 46.0000                   5.3596                4000.0000 
+            gross_refund               refund_won                  net_won 
+                  0.0000                   0.0000               -4000.0000 
+                 roi_pct                  roi_low                 roi_high 
+               -100.0000                -100.0000                -100.0000 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                 69.1062                   0.0000                   0.0000 
+roi_at_5pct_lower_refund                roi_gross 
+               -100.0000                -100.0000 
+
+Market favourite
+                    bets                     wins                 miss_pct 
+               2152.0000                 801.0000                  62.7788 
+             median_odds               mean_p_pct                stake_won 
+                  2.3000                  37.2002             2152000.0000 
+            gross_refund               refund_won                  net_won 
+            1724500.0000             1724500.0000             -427500.0000 
+                 roi_pct                  roi_low                 roi_high 
+                -19.8652                 -23.2690                 -16.5370 
+       predicted_roi_pct               taxed_wins           top_win_refund 
+                -19.9800                   0.0000                4600.0000 
+roi_at_5pct_lower_refund                roi_gross 
+                -23.8720                 -19.8652 

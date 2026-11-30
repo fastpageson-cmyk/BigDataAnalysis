@@ -1,0 +1,22 @@
+weights (log p at decision, move last 10 min, move 30→10 min): [ 0.996  0.821 -0.042]
+races train 908, test 597
+Test log loss (lower is better):
+  odds at decision time                  2.08267
+  decision odds + movement               2.07619
+  final odds (not known when betting)    2.03509
+
+One bet per race at final dividend. EV floor chosen on train by CI lower bound: none (no floor had 50 train bets)
+Share of test horses with EV > 0: 0.0081
+ part  edge  bets  hits     roi   lower   upper
+train  0.00    13     4  0.1846 -0.7385  1.2540
+train  0.05     7     1 -0.2286     NaN     NaN
+train  0.10     6     1 -0.1000     NaN     NaN
+train  0.20     3     1  0.8000     NaN     NaN
+train  0.30     1     0 -1.0000     NaN     NaN
+ test  0.00    14     1 -0.8071 -1.0000 -0.4214
+ test  0.05    10     1 -0.7300 -1.0000 -0.1900
+ test  0.10     4     1 -0.3250     NaN     NaN
+ test  0.20     1     0 -1.0000     NaN     NaN
+ test  0.30     0     0     NaN     NaN     NaN
+
+Baseline, every horse in test at final odds: ROI -0.2332

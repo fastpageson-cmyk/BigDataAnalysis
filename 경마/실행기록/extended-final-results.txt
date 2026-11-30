@@ -1,0 +1,158 @@
+
+ 2025 train starts 50285 test starts 25259 test races 2432 
+           winner_hit top3_precision log_loss   brier
+uniform       0.11184        0.31044  2.33403 0.90244
+basic         0.28495        0.47725  2.03469 0.83487
+activity      0.28495        0.47629  2.03204 0.83447
+elo           0.28454        0.47615  2.03203 0.83446
+jockey        0.28906        0.48986  2.00066 0.82801
+strength      0.29112        0.49452  1.98783 0.82435
+context       0.29276        0.49493  1.98885 0.82472
+market        0.37993        0.54962  1.77661 0.76215
+calibrated    0.37993        0.54962  1.77549 0.76200
+combined      0.37706        0.55208  1.77358 0.76143
+activity - basic loss 
+   delta    lower    upper 
+-0.00265 -0.00419 -0.00101 
+elo - activity loss 
+ delta  lower  upper 
+-1e-05 -3e-05  1e-05 
+jockey - elo loss 
+   delta    lower    upper 
+-0.03137 -0.04082 -0.02162 
+strength - jockey loss 
+   delta    lower    upper 
+-0.01282 -0.01896 -0.00701 
+context - strength loss 
+   delta    lower    upper 
+ 0.00101 -0.00154  0.00321 
+calibrated - market loss 
+   delta    lower    upper 
+-0.00112 -0.00172 -0.00047 
+combined - calibrated loss 
+   delta    lower    upper 
+-0.00191 -0.00686  0.00346 
+context - basic shortlist 
+  delta   lower   upper 
+0.01768 0.01112 0.02483 
+combined - calibrated accuracy 
+   delta    lower    upper 
+-0.00288 -0.01290  0.00645 
+context - market loss 
+  delta   lower   upper 
+0.21223 0.19014 0.23285 
+Place-odds shortlist, races: 2406 
+  win_market place_market 
+     0.54794      0.55542 
+place_market - win_market shortlist 
+  delta   lower   upper 
+0.00748 0.00126 0.01405 
+Per-venue winner log loss and race counts
+부산경남 709 
+   uniform      basic   activity        elo     jockey   strength    context 
+   2.39476    2.09690    2.09513    2.09513    2.05905    2.04226    2.04254 
+    market calibrated   combined 
+   1.81758    1.81661    1.81656 
+서울 1015 
+   uniform      basic   activity        elo     jockey   strength    context 
+   2.33471    2.00286    2.00661    2.00663    1.99562    1.99249    1.99247 
+    market calibrated   combined 
+   1.78481    1.78446    1.78747 
+제주 708 
+   uniform      basic   activity        elo     jockey   strength    context 
+   2.27223    2.01802    2.00532    2.00526    1.94941    1.92666    1.92990 
+    market calibrated   combined 
+   1.72384    1.72146    1.71064 
+Raw-market calibration by predicted win probability
+        bands mean_market_p actual_win
+1    [0,0.02]    0.01348128 0.00867052
+2 (0.02,0.05]    0.03308635 0.03060345
+3  (0.05,0.1]    0.07156072 0.07060817
+4   (0.1,0.2]    0.14144397 0.14832757
+5  (0.2,0.35]    0.26192848 0.26356926
+6    (0.35,1]    0.46147525 0.47327586
+bands
+   [0,0.02] (0.02,0.05]  (0.05,0.1]   (0.1,0.2]  (0.2,0.35]    (0.35,1] 
+       5190        6960        5311        4335        2303        1160 
+
+ 2026 train starts 75544 test starts 22084 test races 2152 
+           winner_hit top3_precision log_loss   brier
+uniform       0.11152        0.32357  2.32145 0.90113
+basic         0.27416        0.48621  2.02681 0.83359
+activity      0.27556        0.48869  2.02277 0.83311
+elo           0.27556        0.48885  2.02256 0.83295
+jockey        0.28067        0.49659  1.99862 0.82938
+strength      0.28810        0.50015  1.98418 0.82580
+context       0.28810        0.50015  1.98394 0.82596
+market        0.37221        0.55096  1.77286 0.76280
+calibrated    0.37221        0.55096  1.77210 0.76290
+combined      0.37268        0.55065  1.76149 0.75991
+activity - basic loss 
+   delta    lower    upper 
+-0.00404 -0.00661 -0.00153 
+elo - activity loss 
+   delta    lower    upper 
+-0.00021 -0.00052  0.00012 
+jockey - elo loss 
+   delta    lower    upper 
+-0.02394 -0.03735 -0.01090 
+strength - jockey loss 
+   delta    lower    upper 
+-0.01443 -0.02038 -0.00839 
+context - strength loss 
+   delta    lower    upper 
+-0.00025 -0.00316  0.00265 
+calibrated - market loss 
+   delta    lower    upper 
+-0.00075 -0.00203  0.00050 
+combined - calibrated loss 
+   delta    lower    upper 
+-0.01061 -0.01572 -0.00562 
+context - basic shortlist 
+  delta   lower   upper 
+0.01394 0.00958 0.01822 
+combined - calibrated accuracy 
+   delta    lower    upper 
+ 0.00046 -0.00507  0.00551 
+context - market loss 
+  delta   lower   upper 
+0.21108 0.18864 0.23614 
+Place-odds shortlist, races: 2101 
+  win_market place_market 
+     0.54863      0.55148 
+place_market - win_market shortlist 
+   delta    lower    upper 
+ 0.00286 -0.00349  0.00928 
+Per-venue winner log loss and race counts
+부산경남 603 
+   uniform      basic   activity        elo     jockey   strength    context 
+   2.37371    2.01500    2.01531    2.01511    1.98147    1.97300    1.97228 
+    market calibrated   combined 
+   1.73503    1.73242    1.73363 
+서울 900 
+   uniform      basic   activity        elo     jockey   strength    context 
+   2.33849    2.02284    2.02539    2.02515    2.02248    2.00973    2.00919 
+    market calibrated   combined 
+   1.79261    1.79195    1.78479 
+제주 649 
+   uniform      basic   activity        elo     jockey   strength    context 
+   2.24927    2.04329    2.02607    2.02589    1.98144    1.95916    1.95976 
+    market calibrated   combined 
+   1.78061    1.78145    1.75507 
+Raw-market calibration by predicted win probability
+        bands mean_market_p  actual_win
+1    [0,0.02]    0.01346122 0.007948443
+2 (0.02,0.05]    0.03272019 0.032231405
+3  (0.05,0.1]    0.07190195 0.069441303
+4   (0.1,0.2]    0.14192815 0.144519131
+5  (0.2,0.35]    0.26191651 0.272327965
+6    (0.35,1]    0.46864296 0.476464938
+bands
+   [0,0.02] (0.02,0.05]  (0.05,0.1]   (0.1,0.2]  (0.2,0.35]    (0.35,1] 
+       4655        6050        4421        3868        2049        1041 
+
+Wet versus dry, adjusted race pace in seconds per km, races: 11861 
+                  estimate  lower  upper
+track부산경남:wet   -0.573 -0.740 -0.405
+track서울:wet       -0.442 -0.578 -0.307
+track제주:wet       -0.046 -0.360  0.268

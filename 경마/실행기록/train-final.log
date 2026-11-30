@@ -1,0 +1,13 @@
+lightgbm: calibration weights [0.567 0.413], Jan-Jun log loss 1.79812
+xgboost: calibration weights [0.534 0.436], Jan-Jun log loss 1.79627
+catboost: calibration weights [0.505 0.463], Jan-Jun log loss 1.79660
+extra_trees: calibration weights [0.61  0.383], Jan-Jun log loss 1.79991
+raceboost: calibration weights [1.045 0.571], Jan-Jun log loss 1.79620
+deepsets: calibration weights [1.045 0.145], Jan-Jun log loss 1.79983
+attention: calibration weights [1.046 0.161], Jan-Jun log loss 1.79743
+lambdarank: calibration weights [1.061 0.   ], Jan-Jun log loss 1.80274
+lightgbm_base: calibration weights [0.52  0.452], Jan-Jun log loss 1.79734
+raceboost_base: calibration weights [1.044 0.582], Jan-Jun log loss 1.79578
+Ensemble: ['raceboost_base', 'raceboost', 'xgboost']
+raceboost_seoul: calibration weights [1.078 0.191], Jan-Jun log loss 1.78017
+raceboost_seoul_workouts: calibration weights [1.077 0.255], Jan-Jun log loss 1.77895

@@ -1,0 +1,17 @@
+Odds move from snapshot to final dividend odds
+  ≥ 0 min before start (median  -2.6): |change| median 20.8%, p90 45.8%, races 1509
+  ≥ 5 min before start (median  -6.6): |change| median 23.6%, p90 52.4%, races 1509
+  ≥10 min before start (median -12.6): |change| median 25.0%, p90 55.6%, races 1509
+  ≥30 min before start (median -33.6): |change| median 26.1%, p90 67.8%, races 1509
+  ≥60 min before start (median -63.6): |change| median 26.7%, p90 72.7%, races 1509
+
+Late move quintile (4 = shortened most) vs actual win rate
+             n     win  p_snapshot  p_final
+quintile                                   
+0         3700  0.0368      0.0642   0.0427
+1         3687  0.0618      0.0861   0.0689
+2         3678  0.0954      0.1024   0.0958
+3         3696  0.1144      0.0969   0.1091
+4         3680  0.1019      0.0596   0.0928
+
+Predicting log(final / 5-min odds) from the 30→5 min trend and the 5-min odds: holdout R² 0.027

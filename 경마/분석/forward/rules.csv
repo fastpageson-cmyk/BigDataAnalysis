@@ -1,0 +1,3 @@
+name,role,edge,odds,picks,method,multiplier,race_cap,day_cap,funding
+pooled_edge05,primary,0.05,40,1,kelly,0.25,0.02,0.1,compound
+locked_edge10,secondary,0.1,40,1,kelly,0.25,0.02,0.1,compound

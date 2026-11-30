@@ -1,0 +1,84 @@
+
+ 2025 | train starts: 5295 | test starts: 10837 | test races: 1042 
+     random      rating        card       basic       speed     section 
+     29.228      40.819      43.378      50.224      50.576      50.672 
+conditional 
+     50.480 
+Mean top-three hits per race
+     random      rating        card       basic       speed     section 
+     0.8768      1.2246      1.3013      1.5067      1.5173      1.5202 
+conditional 
+     1.5144 
+Brier score
+   card   basic   speed section 
+0.19394 0.18150 0.18088 0.18111 
+basic minus rating percentage points
+change    low   high 
+ 9.405  7.461 11.165 
+basic minus card percentage points
+change    low   high 
+ 6.846  5.063  8.485 
+section minus basic percentage points
+change    low   high 
+ 0.448 -0.259  1.091 
+speed minus basic percentage points
+change    low   high 
+ 0.352 -0.123  0.805 
+section minus speed percentage points
+change    low   high 
+ 0.096 -0.600  0.798 
+conditional minus section percentage points
+change    low   high 
+-0.192 -0.723  0.356 
+Handicap: 0 | races: 302 | top-three precision %
+     random      rating        card       basic       speed     section 
+     28.699      49.007      40.728      50.331      51.214      51.545 
+conditional 
+     51.545 
+Handicap: 1 | races: 740 | top-three precision %
+     random      rating        card       basic       speed     section 
+     29.443      37.477      44.459      50.180      50.315      50.315 
+conditional 
+     50.045 
+
+ 2026 | train starts: 16132 | test starts: 9771 | test races: 937 
+     random      rating        card       basic       speed     section 
+     29.079      37.780      40.911      49.342      49.875      49.769 
+conditional 
+     50.053 
+Mean top-three hits per race
+     random      rating        card       basic       speed     section 
+     0.8724      1.1334      1.2273      1.4803      1.4963      1.4931 
+conditional 
+     1.5016 
+Brier score
+   card   basic   speed section 
+0.19491 0.18224 0.18180 0.18174 
+basic minus rating percentage points
+change    low   high 
+11.562  9.027 13.990 
+basic minus card percentage points
+change    low   high 
+ 8.431  6.731 10.221 
+section minus basic percentage points
+change    low   high 
+ 0.427 -0.105  0.943 
+speed minus basic percentage points
+change    low   high 
+ 0.534 -0.211  1.172 
+section minus speed percentage points
+change    low   high 
+-0.107 -0.861  0.680 
+conditional minus section percentage points
+change    low   high 
+ 0.285 -0.357  0.918 
+Handicap: 0 | races: 299 | top-three precision %
+     random      rating        card       basic       speed     section 
+     28.925      46.377      39.353      49.387      50.948      50.279 
+conditional 
+     50.279 
+Handicap: 1 | races: 638 | top-three precision %
+     random      rating        card       basic       speed     section 
+     29.151      33.751      41.641      49.321      49.373      49.530 
+conditional 
+     49.948 

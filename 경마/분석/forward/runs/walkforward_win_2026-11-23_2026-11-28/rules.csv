@@ -1,0 +1,2 @@
+year,kind,calib_from,select_from,bet,edge,cap,tickets,hits,stakes,net,roi,lower,upper
+2026,win,2025-11-28,2026-05-24,True,0.05,20.0,69.0,19.0,69000.0,88400.0,1.281159420289855,0.436703797190518,2.07565

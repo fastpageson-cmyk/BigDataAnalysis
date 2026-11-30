@@ -1,0 +1,24 @@
+
+ 2025 | previous holdout: 2424 | evaluation: 2432 
+  form_log market_log 
+   0.05554    0.99308 
+                  winner_hit top3_precision log_loss   brier
+market               0.37993        0.54962  1.77661 0.76215
+calibrated_market    0.37993        0.54962  1.77522 0.76194
+combined             0.37911        0.55112  1.77504 0.76201
+combined - calibrated_market loss 
+   delta    lower    upper 
+-0.00017 -0.00099  0.00064 
+Selected candidates: 0 | best estimated net return: -11.23 %
+
+ 2026 | previous holdout: 2432 | evaluation: 2152 
+  form_log market_log 
+   0.04051    1.04735 
+                  winner_hit top3_precision log_loss   brier
+market               0.37221        0.55096  1.77286 0.76280
+calibrated_market    0.37221        0.55096  1.77205 0.76324
+combined             0.37361        0.55173  1.77175 0.76326
+combined - calibrated_market loss 
+   delta    lower    upper 
+-0.00030 -0.00104  0.00044 
+Selected candidates: 0 | best estimated net return: -9.38 %
