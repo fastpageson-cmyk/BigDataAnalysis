@@ -8,7 +8,12 @@ import pandas as pd
 OUT = Path(__file__).resolve().parent / "결과"
 for f in Path.home().joinpath("Library/Fonts").glob("Pretendard-*.otf"):
     font_manager.fontManager.addfont(str(f))
-plt.rcParams.update({"font.family": "Pretendard", "axes.spines.top": False, "axes.spines.right": False,
+colab_font = OUT.parent / "글꼴/NotoSansCJKkr-Regular.otf"
+if colab_font.is_file():
+    font_manager.fontManager.addfont(str(colab_font))
+available_fonts = set(font_manager.get_font_names())
+font = next((name for name in ("Pretendard", "Noto Sans CJK KR") if name in available_fonts), "sans-serif")
+plt.rcParams.update({"font.family": font, "axes.spines.top": False, "axes.spines.right": False,
                      "figure.dpi": 200, "axes.unicode_minus": False})
 INK, GREY, ACCENT = "#2E3136", "#A0A4AA", "#C8102E"
 

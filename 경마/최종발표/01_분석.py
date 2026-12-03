@@ -37,7 +37,7 @@ log("0 원자료 전체", d, "마사회 성적표 가공본 2003~2026")
 d = d[d["track"].ne("영천")]
 log("1 영천 제외", d, "경주 수가 적고 기간이 짧음")
 d = d[~d["date"].between(*BROKEN)]
-log("2 무관중 기간 제외", d, "2020-02-23~2021-10-31 매출이 수천 원대라 배당이 가격 기능을 못 함")
+log("2 무관중 기간 제외", d, "2020-02-23~2021-10-31 단승 매출 중앙값: 2020년 구간 5,200원, 2021년 구간 2,671,300원")
 ex = pd.read_csv(ROOT / "데이터/exotics_2003_2026.csv.gz")
 d["race_no"] = d["race"].str.rsplit("_", n=1).str[1].astype(int)
 ex = ex.merge(d[["race", "date", "track", "race_no"]].drop_duplicates(), on=["date", "track", "race_no"])
@@ -47,16 +47,16 @@ log("3a 단승 매출 기록 없는 경주 제외", d, "매출표가 없는 날�
 d = d[d["race"].map(pools["win"]).ge(10_000_000)]
 log("3b 단승 매출 1천만 원 미만 제외", d, "작은 풀은 몇 장 구매로 배당이 크게 바뀜")
 d = d[d.groupby("race")["won"].transform("sum").eq(1)]
-log("4 우승마 1두가 아닌 경주 제외", d, "동착·결측은 우승 확률 비교 불가")
+log("4 우승마 1두가 아닌 경주 제외", d, "우승마가 한 마리인 경주만 대상으로 로그 손실 비교")
 ok = (d["win_odds"].ge(1) & np.isfinite(d["win_odds"])).groupby(d["race"]).transform("all")
 d = d[ok]
 log("5 단승 배당 결측·1 미만 경주 제외", d, "확률 계산 불가(취소·무효마 포함 경주)")
 top2 = quinella_top2(ex[ex["kind"].eq("quinella_odds")][["race", "combo", "value"]])
 d["top2"] = top2.reindex(pd.MultiIndex.from_frame(d[["race", "gate"]])).to_numpy()
 d = d[d.groupby("race")["top2"].transform(lambda x: x.notna().all() and (x > 0).all())]
-log("6 복승 배당 없는 말이 있는 경주 제외", d, "복승 유래 확률 계산 불가")
+log("6 양의 복승 배당 조합에 등장하지 않는 말이 있는 경주 제외", d, "말별 2위 안 확률 산출에 필요한 출전마 포함 여부를 확인")
 d = d[d["date"].ge("2007-01-01")].sort_values(["race", "gate"]).copy()
-log("7 2003~2006 제외(성적 누적용)", d, "초기 연도는 과거 성적 피처가 비어 있음")
+log("7 2003~2006 제외(성적 누적용)", d, "과거 성적 피처에 쓸 기록을 쌓는 기간으로 지정")
 assert not d.duplicated(["race", "gate"]).any()
 
 d["year"] = d["date"].str[:4].astype(int)

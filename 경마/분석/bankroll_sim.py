@@ -10,7 +10,7 @@
   kelly  : 다마리 켈리 포트폴리오(Smoczynski–Tomkins). 경주 결과 전체를 놓고 로그 자산 기대값을 최대화하는
            배분을 구한 뒤 ¼만 건다. 한 말이 지면 다른 말이 메우도록 여러 마리에 나눠 사는 방식이다.
   dutch  : 후보 말들에 1/배당 비례로 나눠 누가 이기든 같은 환급이 되게 한다(손실 확률 최소화). 총액은 자금의 1%.
-공통 한도: 경주당 자금의 1%, 표 한 장 상한 cap(10만 원 또는 무제한), 그리고 말마다 가격 영향을 넣은
+공통 한도: 경주당 자금의 1%, 같은 경주 구매액 합계 상한 cap(10만 원 또는 무제한), 그리고 말마다 가격 영향을 넣은
 기대이익 최대 금액(b_opt)을 넘지 않는다(켈리·더칭도 포함, 큰 자금에서 풀을 망가뜨리지 않게).
 사용: python bankroll_sim.py <결과 폴더> <features.csv.gz> <exotics.csv.gz> <출력 csv>
 """
@@ -68,14 +68,17 @@ def stakes(g, how, bank, cap):
         b = .25 * kelly(p, o) * bank
     else:
         b = (1 / o) / (1 / o).sum() * RACE_SHARE * bank
-    b = np.minimum(np.minimum(b, g["b_opt"].to_numpy()), cap or np.inf)
+    b = np.minimum(b, g["b_opt"].to_numpy())
+    race_limit = RACE_SHARE * bank
+    if cap is not None:
+        race_limit = min(race_limit, cap)
     total = b.sum()
-    if total > RACE_SHARE * bank:
-        b = b * RACE_SHARE * bank / total
+    if total > race_limit:
+        b = b * race_limit / total
     return np.floor(b / 100) * 100  # 100원 단위
 
 
-def run(c, how, start, cap, lo, hi):
+def run(c, how, start, cap, lo, hi, ledger=None):
     c = c[c["year"].between(lo, hi)]
     bank, peak, worst_dd, staked, n, hits = start, start, 0., 0., 0, 0
     year_start, year_ret = {}, {}
@@ -91,6 +94,8 @@ def run(c, how, start, cap, lo, hi):
         held = g["W"].to_numpy() * .8 / pay
         odds = np.maximum((g["W"].to_numpy() + mine) * .8 / (held + b), 1)
         refund = np.where(won & (b > 0), net_refund(np.maximum(b, 1), odds), 0).sum()
+        if ledger is not None:
+            ledger.append((date, mine, refund - mine))
         bank += refund - mine
         staked, n, hits = staked + mine, n + int((b > 0).sum()), hits + int((won & (b > 0)).any())
         peak = max(peak, bank)
